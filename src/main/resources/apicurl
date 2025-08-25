@@ -1,0 +1,29 @@
+
+1. Create and update
+curl -X POST http://localhost:8080/api/pet-types/2/attributes \
+  -H "Content-Type: application/json" \
+  -d '{
+        "temperament": "FRIENDLY",
+        "lengthCm": 75.0,
+        "weightKg": 28.5,
+        "notes": "Typical adult dog profile"
+      }'
+
+
+2. Get by type Id
+curl http://localhost:8080/api/pet-types/2/attributes
+
+3. Get By Id
+curl http://localhost:8080/api/pet-attributes/1
+
+
+ Response
+ {
+   "id": 2,
+   "typeId": 2,
+   "petTypeKind": "CAT",
+   "temperament": "FRIENDLY",
+   "lengthCm": 75,
+   "weightKg": 28.5,
+   "notes": "Typical adult dog profile"
+ }
